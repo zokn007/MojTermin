@@ -1,1 +1,2 @@
-window.MOJTERMIN_API = "PASTE_PUBLIC_EXEC_URL_HERE";
+window.MOJTERMIN_API="https://script.google.com/macros/s/AKfycbyKcouhLjMqm2Dkuuh0ReA78OCHM4NytZNhzm4YXvEelIKKtJUl2lQO_d57-xEHrAxslQ/exec";
+window.MOJTERMIN_CLIENT="575685853213-a2qtr4qi107g74s9l7g73cuq32cmkrvc.apps.googleusercontent.com";
